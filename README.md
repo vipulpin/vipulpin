@@ -2,7 +2,7 @@
 
 bmath + bba double degree @ uwaterloo & laurier. into data and finance.
 
-- building **Noble** - investment platform that simplifies planning for beginners
+- building **runway** - See if your money lasts through co-op
 - business development @ Enabled Talent
 - python · typescript · sql · react · excel · git · racket
 
